@@ -4,7 +4,7 @@ Code, trained models and results for challenge 1.8 of the 2026 ML for Microscopy
 
 ![method](figures/method.png)
 
-## The idea
+## Summary
 
 > Corrupt the candidate segmentations ourselves, so we know exactly where the damage is. Train a network to find that damage from the image. Then point the network at the real candidates and count how much "damage" it sees.
 
@@ -19,7 +19,7 @@ Code, trained models and results for challenge 1.8 of the 2026 ML for Microscopy
 
 The method is the same for every dataset. Only the corruption menu is tailored to the error types seen among each dataset's candidates (see the docstring of each `critic_*.py`).
 
-## How the outputs answer the challenge
+## Outputs for challenge
 
 | Expected output | Where |
 |---|---|
