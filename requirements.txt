@@ -1,0 +1,8 @@
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+torch>=2.3
+scikit-learn>=1.5
+scikit-image>=0.24
+tifffile>=2024.1
+matplotlib>=3.8

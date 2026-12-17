@@ -1,0 +1,9 @@
+# data and generated files are not part of the repository
+# (trained critics in models/ and results in results/ ARE included)
+*.tif
+*.tiff
+*.npz
+outputs/
+cache/
+submission/
+__pycache__/
