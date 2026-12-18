@@ -1,5 +1,7 @@
 # Segmentation quality assessment without ground truth: a self-supervised critic
 
+[Video here](https://github.com/liamburrows/segmentation_critic/blob/main/summary.pdf)
+
 Code, trained models and results for challenge 1.8 of the 2026 ML for Microscopy Hackathon. The method ranks candidate segmentations of the same image or volume **without ground truth**, and produces a per-pixel map of where each candidate is probably wrong.
 
 ![method](figures/method.png)
