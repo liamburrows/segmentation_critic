@@ -58,7 +58,7 @@ python critic_fibsem.py   --apply_to NEW_FIBSEM_FOLDER              --weights mo
 ```
 The FIB-SEM folder must use the same `data.csv` layout (columns `image_id, image, label_A ... label_D`). New 3D data must use the same `image/` and `segmentations/` layout.
 
-**Train from scratch** (laptop GPU, RTX 4060):
+**Train from scratch**:
 ```bash
 python critic_cryoet.py   --data CryoET_Synaptic_Vesicle            # about 20 min
 python critic_placenta.py --data CryoET_Human_Placenta_2/Hackathon  # about 25 min
