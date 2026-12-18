@@ -13,7 +13,6 @@ Code, trained models and results for challenge 1.8 of the 2026 ML for Microscopy
   1. Take a candidate label u. All candidates are used, with no filtering.
   2. Damage a random crop with synthetic corruptions: u′ = C(u).
   3. Train with binary cross-entropy against the answer key t(x) = 1[u′(x) ≠ u(x)].
-- **Why it works:** because the critic sees the image, it has to learn image–label consistency.
 - **Score:** each real candidate v (never modified) gets R(v) = Σₓ φ_Θ(x; I, v), the expected number of wrong pixels. **Lowest R = best.** In 3D the critic is applied slice by slice and R is summed over the volume.
 - **Review priority:** Priority_j = R_j\* / median_i R_i\*, where R_j\* is the score of image j's best candidate. Values above 1 mean even the best candidate looks worse than that of a typical image, so these are reviewed first. The critic map shows where to look.
 
